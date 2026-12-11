@@ -123,7 +123,7 @@ University of Karachi | 2020–2022
 - Explored CRUD functionality and REST API integration.
 - Worked with interactive frontend components and backend services through AI-assisted development.
 
-### Recipe Blog Website
+### [Recipe Blog Website](https://github.com/Rida3535/RecipeBlog)
 
 **Technologies:** Python, Flask
 
@@ -131,14 +131,19 @@ University of Karachi | 2020–2022
 - Explored application architecture and software design patterns.
 - Worked with Factory, Repository, Strategy, and Singleton patterns.
 
-### Pomodoro Timer
+### Pomodoro Timer Projects
 
-**Technologies:** JavaScript, React, Redux
+- [Vanilla JavaScript](YOUR_REPOSITORY_LINK)
+- [React Native](YOUR_REPOSITORY_LINK)
+- [Redux](YOUR_REPOSITORY_LINK)
+- [Modern React](YOUR_REPOSITORY_LINK)
+  
+**Technologies:** JavaScript, React, Redux, Vanilla Js
 
 - Timer application featuring time management functionality.
 - Explored component-based development, application state management, and React Hooks.
 
-### Data Cleaning & Transformation
+### [Data Cleaning & Transformation](https://github.com/Rida3535/Data-Cleaning-and-Transformation-using-NumPy-Pandas)
 
 **Technologies:** Python, NumPy, Pandas
 
