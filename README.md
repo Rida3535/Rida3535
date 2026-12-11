@@ -1,3 +1,5 @@
+![Profile Banner](./assets/5065282.jpg)
+
 # Hi, I'm Rida Naseer 👋
 
 ### Computer Science Graduate | Aspiring AI Engineer | Software Development
