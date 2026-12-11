@@ -174,8 +174,8 @@ My current focus is building strong technical foundations through the PSEB AI En
 I'm interested in connecting with developers, AI enthusiasts, designers, and technology professionals.
 
 - GitHub: https://github.com/Rida3535
-- LinkedIn: Add your LinkedIn profile link
-- Email: Add your preferred professional email
+- LinkedIn: www.linkedin.com/in/rida-naseer-930033264
+- Email: rida.naseer35@gmail.com
 
 ---
 
