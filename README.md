@@ -10,6 +10,9 @@ Currently, I'm developing my technical foundations through structured AI Enginee
 
 ---
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Aspiring+AI+Engineer;Computer+Science+Graduate;Exploring+Machine+Learning;Building+Practical+Tech+Projects" alt="Typing SVG" />
+</p>
 ## 👩‍💻 About Me
 
 - 🎓 Computer Science graduate from the University of Karachi.
