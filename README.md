@@ -1,4 +1,4 @@
-![Profile Banner](./assets/cover_img.jpg)
+![Profile Banner](./assets/cover_img.png)
 
 # Hi, I'm Rida Naseer 👋
 
