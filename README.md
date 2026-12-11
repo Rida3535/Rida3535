@@ -206,4 +206,7 @@ Explore my UI/UX designs, creative work, and projects:
 
 ## 📊 GitHub Statistics
 
-
+<p align="center">
+  <img src="./profile/stats.svg" height="165" alt="GitHub Stats" />
+  <img src="./profile/top-langs.svg" height="165" alt="Top Languages" />
+</p>
