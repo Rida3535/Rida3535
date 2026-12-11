@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="./assets/5065282.jpg" width="100%" height="180" alt="Profile Banner" />
-</p>
+![Profile Banner](./assets/5065282.jpg)
 
 # Hi, I'm Rida Naseer 👋
 
