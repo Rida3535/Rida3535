@@ -203,3 +203,10 @@ Explore my UI/UX designs, creative work, and projects:
 ---
 
 ⭐ Thanks for visiting my profile! Feel free to explore my repositories and follow my learning journey.
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Rida3535&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rida3535&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
