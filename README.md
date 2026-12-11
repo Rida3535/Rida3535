@@ -1,6 +1,5 @@
 ![Profile Banner](./assets/cover_img.png)
 
-## Hi! 👋
 
 I'm a Computer Science graduate interested in Artificial Intelligence, Software Development, and building practical technology solutions.
 
