@@ -133,10 +133,10 @@ University of Karachi | 2020–2022
 
 ### Pomodoro Timer Projects
 
-- [Vanilla JavaScript](YOUR_REPOSITORY_LINK)
-- [React Native](YOUR_REPOSITORY_LINK)
-- [Redux](YOUR_REPOSITORY_LINK)
-- [Modern React](YOUR_REPOSITORY_LINK)
+- [Vanilla JavaScript](https://github.com/Rida3535/PomodoroTimer_VanillaJS)
+- [React Native](https://github.com/Rida3535/PomodoroTimer_ReactNative)
+- [Redux](https://github.com/Rida3535/PomodoroTimer_Redux)
+- [Modern React](https://github.com/Rida3535/PomodoroTimer_ModernReact)
   
 **Technologies:** JavaScript, React, Redux, Vanilla Js
 
