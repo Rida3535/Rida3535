@@ -179,4 +179,10 @@ I'm interested in connecting with developers, AI enthusiasts, designers, and tec
 
 ---
 
+### 🌐 My Portfolio
+Explore my UI/UX designs, creative work, and projects:
+[Visit My Portfolio](https://portfolio-rida-studio.vercel.app)
+
+---
+
 ⭐ Thanks for visiting my profile! Feel free to explore my repositories and follow my learning journey.
