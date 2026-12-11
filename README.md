@@ -1,9 +1,5 @@
 ![Profile Banner](./assets/cover_img.png)
 
-# Hi, I'm Rida Naseer 👋
-
-### Computer Science Graduate | Aspiring AI Engineer | Software Development
-
 I'm a Computer Science graduate interested in Artificial Intelligence, Software Development, and building practical technology solutions.
 
 Currently, I'm developing my technical foundations through structured AI Engineering training, academic projects, and hands-on experimentation.
