@@ -1,6 +1,5 @@
 ![Profile Banner](./assets/cover_img.png)
 
-
 I'm a Computer Science graduate interested in Artificial Intelligence, Software Development, and building practical technology solutions.
 
 Currently, I'm developing my technical foundations through structured AI Engineering training, academic projects, and hands-on experimentation.
