@@ -2,7 +2,7 @@
 
 I'm a Computer Science graduate interested in Artificial Intelligence, Software Development, and building practical technology solutions.
 
-Currently, I'm developing my technical foundations through structured AI Engineering training, academic projects, and hands-on experimentation.
+Currently, I'm strengthening my technical foundations through the PSEB AI Engineering Bootcamp, hands-on projects, and continuous learning.
 
 ---
 
@@ -12,13 +12,13 @@ Currently, I'm developing my technical foundations through structured AI Enginee
 
 ## 👩‍💻 About Me
 
-- 🎓 Computer Science graduate from the University of Karachi.
+- 🎓 Computer Science graduate from the University of Karachi (UBIT).
 - 🤖 Currently enrolled in the PSEB AI Engineering Bootcamp (210 hours).
 - 🐍 Strengthening my Python, data analysis, and software engineering foundations.
 - 💻 Interested in AI Engineering, Machine Learning, and Backend Development.
-- 🎨 Experienced in UI/UX design, wireframing, prototyping, and graphic design.
+- 🎨 Background in UI/UX design, prototyping, and graphic design.
 - 🛠️ Exploring AI-assisted development while improving my independent coding abilities.
-- 🌱 Believe in continuous learning and building practical projects.
+- 🌱 Enjoy learning new technologies and building practical projects.
 
 ---
 
@@ -39,60 +39,35 @@ Currently, I'm developing my technical foundations through structured AI Enginee
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" width="42" alt="Figma"/>
 </p>
 
-### Programming & Databases
+**Programming & Databases**
+- Python (Beginner), JavaScript (Project Exposure)
+- SQL (Intermediate), MongoDB (Project Exposure)
 
-- Python — Beginner
-- SQL — Intermediate
-- JavaScript — Project exposure
-- Database Management — Academic foundation
-- MongoDB — Project exposure
+**Web & Software Development**
+- HTML, CSS, React, Node.js, Express.js
+- Flask, REST API Concepts
 
-### Web & Software Development
-
-- HTML & CSS
-- React — AI-assisted project exposure
-- Node.js & Express.js — AI-assisted project exposure
-- Flask — Academic project experience
-- REST API concepts
-
-### Data & AI
-
-- NumPy and Pandas — Currently developing practical skills
+**Data & AI**
+- NumPy, Pandas
 - Data Cleaning and Transformation
-- Exploratory Data Analysis — Learning
-- Machine Learning — Upcoming bootcamp module
-- Generative AI and LLM Engineering — Upcoming bootcamp modules
+- Exploratory Data Analysis (Learning)
+- Machine Learning and Generative AI (Upcoming Bootcamp Modules)
 
-### Tools & Design
-
-- Git & GitHub — Intermediate
-- Figma — UI/UX Design
-- Adobe Illustrator
-- Adobe Photoshop
-- Canva
+**Tools & Design**
+- Git & GitHub, Figma
+- Adobe Illustrator, Photoshop, Canva
 - Wireframing and Prototyping
 
 ---
 
 ## 🎓 Education & Professional Training
 
-**PSEB AI Engineering Bootcamp**
+**P**PSEB AI Engineering Bootcamp — 210 Hours**  
+Currently Enrolled | 2026
 
-- Technical Training | 210 Hours
-- Currently Enrolled | 2026
-- Curriculum includes:
-  - Python & Software Engineering Foundations
-  - Data Analysis & Data Engineering
-  - Machine Learning & Deep Learning
-  - Generative AI & LLM Engineering
-  - RAG & Information Retrieval
-  - Agentic AI Engineering
-  - AI Backend Development
-  - MLOps & LLMOps
-  - Azure Cloud & AI Deployment
-  - Industry Capstone Project
+Focus areas include Python, Data Engineering, Machine Learning, Deep Learning, Generative AI, RAG, AI Agents, MLOps, and Azure AI Deployment.
 
-**Bachelor of Science in Computer Science (BSCS)**  
+**BS Computer Science (BSCS)**  
 University of Karachi | 2024–2025
 
 **Bachelor of Computer Science (BCS)**  
@@ -102,92 +77,37 @@ University of Karachi | 2020–2022
 
 ## 🚀 Selected Projects
 
-### CoLab Studio — Real-Time Code Collaboration Workspace
+[**Project Management Website**](https://github.com/Rida3535/Project-Management-App)  
+React, Node.js, Express.js  
+Academic full-stack project exploring project management, CRUD operations, and REST API integration.
 
-**Technologies:** Node.js, Express.js, MongoDB, Redis, Socket.io, JWT
+[**Data Cleaning & Transformation**](https://github.com/Rida3535/Data-Cleaning-and-Transformation-using-NumPy-Pandas)  
+Python, NumPy, Pandas  
+Practical work involving data manipulation, cleaning, and transformation.
 
-- Academic final-year project focused on collaborative coding.
-- Explored real-time code synchronization and collaborative workspace functionality.
-- Gained exposure to backend architecture, authentication, session management, and database integration.
-- Worked with AI-assisted development tools while learning the underlying implementation.
+[**Recipe Blog Website**](https://github.com/Rida3535/RecipeBlog)  
+Python, Flask  
+Academic recipe management application exploring software architecture and design patterns.
 
-### [Project Management Website](https://github.com/Rida3535/Project-Management-App)
+**Pomodoro Timer Projects**  
+JavaScript, React, React Native, Redux  
+Exploring timer applications through different development approaches and technologies.
 
-**Technologies:** React, Node.js, Express.js
-
-- Academic full-stack application for managing projects.
-- Explored CRUD functionality and REST API integration.
-- Worked with interactive frontend components and backend services through AI-assisted development.
-
-### [Recipe Blog Website](https://github.com/Rida3535/RecipeBlog)
-
-**Technologies:** Python, Flask
-
-- Academic recipe management application.
-- Explored application architecture and software design patterns.
-- Worked with Factory, Repository, Strategy, and Singleton patterns.
-
-### Pomodoro Timer Projects
-
-- [Vanilla JavaScript](https://github.com/Rida3535/PomodoroTimer_VanillaJS)
-- [React Native](https://github.com/Rida3535/PomodoroTimer_ReactNative)
-- [Redux](https://github.com/Rida3535/PomodoroTimer_Redux)
-- [Modern React](https://github.com/Rida3535/PomodoroTimer_ModernReact)
-  
-**Technologies:** JavaScript, React, Redux, Vanilla Js
-
-- Timer application featuring time management functionality.
-- Explored component-based development, application state management, and React Hooks.
-
-### [Data Cleaning & Transformation](https://github.com/Rida3535/Data-Cleaning-and-Transformation-using-NumPy-Pandas)
-
-**Technologies:** Python, NumPy, Pandas
-
-- Exploring data manipulation and transformation.
-- Developing practical data processing skills.
-
----
+**CoLab Studio — Real-Time Code Collaboration**  
+Node.js, Express.js, MongoDB, Redis, Socket.io, JWT  
+Academic final-year project exploring collaborative coding, real-time synchronization, and backend development. Source code is private.
 
 ## 🎨 UI/UX & Design Experience
 
 **UI/UX Intern — Phantom Cave Studio**
-
 - Contributed to interface design for a 2D game.
-- Worked on menus, HUD elements, and usability improvements.
-- Assisted with prototyping, user testing, and visual assets.
+- Worked on menus, HUD elements, prototyping, and usability improvements.
 
 **Graphic Design Team Member — ACM-W UBIT**
-
-- Designed promotional graphics and event materials.
+- Created promotional graphics and event materials.
 - Contributed to branding and social media content.
 
-**Selected Design Projects**
-- YouTube Clone — Mobile UI/UX Design
-- Educatify — E-Learning Platform Design
-- EnerGym — Fitness Application Design
-
----
-
-## 🌱 Currently Learning
-
-My current focus is building strong technical foundations through the PSEB AI Engineering Bootcamp.
-
-- Python programming
-- Data analysis with NumPy and Pandas
-- Data cleaning and validation
-- SQL and data pipelines
-- Software engineering fundamentals
-- Independent coding and problem-solving
-
----
-
-## 🎯 Career Interests
-
-- Artificial Intelligence Engineering
-- Machine Learning
-- Software Development
-- Backend Development
-- Data Engineering
+**Selected Design Projects:** YouTube Clone, Educatify, and EnerGym.
 
 ---
 
@@ -195,19 +115,12 @@ My current focus is building strong technical foundations through the PSEB AI En
 
 I'm interested in connecting with developers, AI enthusiasts, designers, and technology professionals.
 
-- GitHub: https://github.com/Rida3535
-- LinkedIn: www.linkedin.com/in/rida-naseer-930033264
-- Email: rida.naseer35@gmail.com
-
+- **GitHub:** [Rida3535](https://github.com/Rida3535)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/rida-naseer-930033264)
+- **Email:** [rida.naseer35@gmail.com](mailto:rida.naseer35@gmail.com)
+- **Portfolio:** [Visit My Portfolio](https://portfolio-rida-studio.vercel.app/)
+  
 ---
-
-### 🌐 My Portfolio
-Explore my UI/UX designs, creative work, and projects:
-[Visit My Portfolio](https://portfolio-rida-studio.vercel.app)
-
----
-
-⭐ Thanks for visiting my profile! Feel free to explore my repositories and follow my learning journey.
 
 ## 📊 GitHub Statistics
 
@@ -222,4 +135,8 @@ Explore my UI/UX designs, creative work, and projects:
 
 <p align="center">
   <img src="./profile/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
+</p>
+
+<p align="center">
+  Thanks for visiting my profile! ✨
 </p>
